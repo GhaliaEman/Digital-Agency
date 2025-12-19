@@ -1,0 +1,180 @@
+  @keyframes float { 0% { transform: translateY(0); } 50% { transform: translateY(-15px); } 100% { transform: translateY(0); } }
+.navbar { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(8px); }
+.navbar a { color: #fff !important; font-weight: 600; }
+.navbar a:hover { color: #facc15 !important; }
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: radial-gradient(circle at top, #6366f1, #1e1b4b);
+      color: #fff;
+      overflow: hidden;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #facc15, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: #dbeafe;
+      max-width: 520px;
+    }
+
+    .glass-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+    }
+
+    .hero-img {
+      max-width: 100%;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    .service-card {
+        
+      transition: transform 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .service-icon {
+      font-size: 50px;
+      color: #ff6b6b;
+      margin-bottom: 20px;
+    }
+  .service-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+.service-card p {
+    color: #f0f0f0;
+}
+
+  .link-hover:hover {
+    color: #ffdd57;
+    transition: 0.3s;
+  }
+
+  .social-icon {
+    color: #fff;
+    font-size: 1.5rem;
+    transition: 0.3s;
+  }
+
+  .social-icon:hover {
+    color: #ffdd57;
+    transform: scale(1.2);
+  }
+
+  footer input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 221, 87, 0.7);
+  }
+
+  footer button:hover {
+    background: #ffdd57;
+    color: #1e1b4b;
+    transition: 0.3s;
+  }
+
+
+  .link-hover:hover {
+    color: #ffdd57;
+    transition: 0.3s;
+  }
+
+  .social-icon {
+    color: #fff;
+    font-size: 1.5rem;
+    transition: 0.3s;
+  }
+
+  .social-icon:hover {
+    color: #ffdd57;
+    transform: scale(1.2);
+  }
+
+  footer input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 221, 87, 0.7);
+  }
+
+  footer button:hover {
+    background: #ffdd57;
+    color: #1e1b4b;
+    transition: 0.3s;
+  }
+
+  .link-hover:hover { color: #ffdd57; transition: 0.3s; }
+  .social-icon { color: #fff; font-size: 1.5rem; transition: 0.3s; }
+  .social-icon:hover { color: #ffdd57; transform: scale(1.2); }
+  footer input:focus { outline:none; box-shadow:0 0 8px rgba(255,221,87,0.7);}
+  footer button:hover { background:#ffdd57; color:#1e1b4b; transition:0.3s; }
+  .footer-logo { animation: glow 3s infinite alternate; }
+  @keyframes glow { 0% {filter: drop-shadow(0 0 5px #ffdd57);} 100% {filter: drop-shadow(0 0 20px #ffdd57);} }
+
+  
+    .link-hover:hover {
+        color: #ffdd57;
+        transition: 0.3s;
+    }
+
+    .social-icon {
+        color: #fff;
+        font-size: 1.5rem;
+        transition: 0.3s;
+    }
+
+    .social-icon:hover {
+        color: #ffdd57;
+        transform: scale(1.2);
+    }
+
+    footer input:focus {
+        outline: none;
+        box-shadow: 0 0 8px rgba(255, 221, 87, 0.7);
+    }
+
+    footer button:hover {
+        background: #fff;
+        color: #1e1b4b;
+        transition: 0.3s;
+        height: 30px;
+        width: 30px;
+    }
+
+    .footer-logo {
+        animation: glow 3s infinite alternate;
+        border-radius: 50%;
+    }
+
+    @keyframes glow {
+        0% {
+            filter: drop-shadow(0 0 5px #ffdd57);
+        }
+
+        100% {
+            filter: drop-shadow(0 0 20px #ffdd57);
+        }
+    }
